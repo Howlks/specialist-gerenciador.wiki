@@ -16,5 +16,5 @@
 - [[Contributing]]
 
 ### Links
-- [Documentation](https://herbertjulio.github.io/specialist-agent/)
+- [Documentation](https://specialistagent.com.br/)
 - [npm](https://www.npmjs.com/package/specialist-agent)

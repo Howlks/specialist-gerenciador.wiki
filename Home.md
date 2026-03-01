@@ -52,7 +52,7 @@ Or via marketplace:
 
 ## Links
 
-- [Full Documentation](https://herbertjulio.github.io/specialist-agent/)
+- [Full Documentation](https://specialistagent.com.br/)
 - [npm Package](https://www.npmjs.com/package/specialist-agent)
 - [GitHub Repository](https://github.com/HerbertJulio/specialist-agent)
 - [Issues](https://github.com/HerbertJulio/specialist-agent/issues)
